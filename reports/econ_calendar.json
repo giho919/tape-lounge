@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:47:01.110875Z",
+  "generated_at": "2026-12-04T14:32:01.400917Z",
   "timezone": "Asia/Seoul",
   "consensus_available": false,
   "method": "공식 무료 일정·실제치 + Binance BTC 1분봉. 컨센서스 미사용.",
@@ -61,7 +61,8 @@
       "source_url": "https://www.bls.gov/schedule/2026/home.htm",
       "btc": {
         "m5": 0.661,
-        "m15": 0.754
+        "m15": 0.754,
+        "m60": -0.513
       },
       "status": "waiting"
     },
