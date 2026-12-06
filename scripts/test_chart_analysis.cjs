@@ -2,7 +2,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const root=path.resolve(__dirname,'..');
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8').replace(/\r\n/g,'\n');
 const app=fs.readFileSync(path.join(root,'lounge-app.js'),'utf8');
-const js=fs.readFileSync(path.join(root,'chart-analysis.js'),'utf8');
+const js=fs.readFileSync(path.join(root,'chart-analysis-202612061423.js'),'utf8');
 let tests=0;function test(label,fn){fn();tests++;console.log('PASS',label);}
 test('분석 탭은 유지하고 라운지 바로가기 버튼은 제거한다',()=>{
  assert(html.includes('data-tab="analysis"'));assert(app.includes('analysis:\'analysis\''));
@@ -15,9 +15,9 @@ test('장기 차트가 기본이고 최근 차트는 접힌 비교 자료다',()
  assert(/<details class="ca-recent" id="caRecent">/.test(section));
  assert.equal((section.match(/data-ca-image/g)||[]).length,2);
  assert(!/<img[^>]+\ssrc=/.test(section),'숨은 탭은 이미지를 요청하면 안 된다');
- assert(section.includes('확정 주봉 데이터(봉 시작일) 2017.08–2026-11-02'));
- assert(section.includes('마지막 완결 주봉은 2026-11-02에 시작해 2026-11-09 08:59 KST에 마감했다.'));
- assert(section.includes('2026.11.10 14:00 KST 스냅샷'));
+ assert(section.includes('확정 주봉 데이터(봉 시작일) 2017.08–2026-11-23'));
+ assert(section.includes('마지막 완결 주봉은 2026-11-23에 시작해 2026-11-30 08:59 KST에 마감했다.'));
+ assert(section.includes('2026.12.06 14:23 KST 스냅샷'));
  assert(section.includes('분석 원본'));
 });
 test('분석 자료는 시세·주문을 조회하지 않고 공통 익명 통계에 참여한다',()=>{
