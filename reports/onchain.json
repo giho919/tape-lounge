@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "asset": "btc",
-  "generated_at": "2026-12-06T23:10:01.765483Z",
-  "as_of": "2026-12-05",
+  "generated_at": "2026-12-07T23:10:02.347429Z",
+  "as_of": "2026-12-06",
   "source": {
     "name": "Coin Metrics Community API",
     "url": "https://community-api.coinmetrics.io/v4",
@@ -10,24 +10,6 @@
     "license_note": "Community data; attribution required"
   },
   "history": [
-    {
-      "date": "2026-06-29",
-      "price": 60175.460563121,
-      "market_cap_usd": 1206509590693.4893,
-      "mvrv": 1.1322838457186375,
-      "active_addresses": 659557,
-      "transactions": 530497,
-      "hash_rate": 831838318.6049633,
-      "issuance_btc": 390.625,
-      "fees_btc": 3.36016433,
-      "blocks": 125,
-      "addresses_with_balance": 56718655,
-      "exchange_inflow_btc": 27454.2689682,
-      "exchange_outflow_btc": 27057.41378323,
-      "exchange_balance_btc": 2652065.25189434,
-      "supply_btc": 20049860.51461828,
-      "roi_1y": -44.46755276019127
-    },
     {
       "date": "2026-06-30",
       "price": 58525.0753614845,
@@ -2884,11 +2866,29 @@
       "fees_btc": 9.62661034,
       "blocks": 137,
       "addresses_with_balance": 57253623,
-      "exchange_inflow_btc": 79739.06954255,
-      "exchange_outflow_btc": 81909.40075539,
-      "exchange_balance_btc": 2780245.37454964,
+      "exchange_inflow_btc": 80005.68299547,
+      "exchange_outflow_btc": 81688.29065017,
+      "exchange_balance_btc": 2780799.46724887,
       "supply_btc": 20121585.46683234,
       "roi_1y": -52.02114454647398
+    },
+    {
+      "date": "2026-12-06",
+      "price": 46334.5799772297,
+      "market_cap_usd": 932345771998.6173,
+      "mvrv": 0.8951773060153326,
+      "active_addresses": 711944,
+      "transactions": 507553,
+      "hash_rate": 1024162257.3852202,
+      "issuance_btc": 443.75,
+      "fees_btc": 3.29047459,
+      "blocks": 142,
+      "addresses_with_balance": 57264057,
+      "exchange_inflow_btc": 24172.96988439,
+      "exchange_outflow_btc": 28850.39830163,
+      "exchange_balance_btc": 2776122.03883163,
+      "supply_btc": 20122029.21569165,
+      "roi_1y": -48.03766946437391
     }
   ]
 }
