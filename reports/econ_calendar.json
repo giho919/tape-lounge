@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:47:01.587933Z",
+  "generated_at": "2026-12-08T14:32:01.577518Z",
   "timezone": "Asia/Seoul",
   "consensus_available": false,
   "method": "공식 무료 일정·실제치 + Binance BTC 1분봉. 컨센서스 미사용.",
@@ -81,7 +81,8 @@
       "source_url": "https://www.bea.gov/news/schedule",
       "btc": {
         "m5": -0.004,
-        "m15": 0.508
+        "m15": 0.508,
+        "m60": 0.199
       },
       "status": "observed"
     },
