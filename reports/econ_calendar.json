@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:42:01.942251Z",
+  "generated_at": "2026-12-08T13:32:01.991610Z",
   "timezone": "Asia/Seoul",
   "consensus_available": false,
   "method": "공식 무료 일정·실제치 + Binance BTC 1분봉. 컨센서스 미사용.",
@@ -80,7 +80,7 @@
       "note": "U.S. International Trade in Goods and Services",
       "source_url": "https://www.bea.gov/news/schedule",
       "btc": {},
-      "status": "upcoming"
+      "status": "observed"
     },
     {
       "id": "89caf100ab894808",
