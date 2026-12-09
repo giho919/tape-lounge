@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:07:01.165340Z",
+  "generated_at": "2026-12-09T19:17:01.407584Z",
   "timezone": "Asia/Seoul",
   "consensus_available": false,
   "method": "공식 무료 일정·실제치 + Binance BTC 1분봉. 컨센서스 미사용.",
@@ -80,7 +80,8 @@
       "note": "경제전망(SEP)·기자회견",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "btc": {
-        "m5": -1.286
+        "m5": -1.286,
+        "m15": -2.488
       },
       "status": "observed"
     },
