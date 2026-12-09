@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:17:01.407584Z",
+  "generated_at": "2026-12-09T20:02:02.000190Z",
   "timezone": "Asia/Seoul",
   "consensus_available": false,
   "method": "공식 무료 일정·실제치 + Binance BTC 1분봉. 컨센서스 미사용.",
@@ -81,7 +81,8 @@
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "btc": {
         "m5": -1.286,
-        "m15": -2.488
+        "m15": -2.488,
+        "m60": -1.969
       },
       "status": "observed"
     },
