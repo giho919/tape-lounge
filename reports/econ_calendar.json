@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:47:01.282750Z",
+  "generated_at": "2026-12-09T13:32:01.977497Z",
   "timezone": "Asia/Seoul",
   "consensus_available": false,
   "method": "공식 무료 일정·실제치 + Binance BTC 1분봉. 컨센서스 미사용.",
@@ -274,6 +274,22 @@
       "actual_supported": false,
       "unit": null,
       "note": "Personal Income and Outlays",
+      "source_url": "https://www.bea.gov/news/schedule",
+      "btc": {},
+      "status": "upcoming"
+    },
+    {
+      "id": "8bc47f1176f6b13e",
+      "source": "BEA",
+      "code": "TRADE",
+      "title": "미국 무역수지",
+      "importance": "SIDE",
+      "scheduled_at": "2027-03-09T13:30:00Z",
+      "previous": null,
+      "actual": null,
+      "actual_supported": false,
+      "unit": null,
+      "note": "U.S. International Trade in Goods and Services",
       "source_url": "https://www.bea.gov/news/schedule",
       "btc": {},
       "status": "upcoming"
