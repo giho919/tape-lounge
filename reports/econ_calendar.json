@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:17:01.703129Z",
+  "generated_at": "2026-12-25T15:07:01.707454Z",
   "timezone": "Asia/Seoul",
   "consensus_available": false,
   "method": "공식 무료 일정·실제치 + Binance BTC 1분봉. 컨센서스 미사용.",
@@ -27,102 +27,6 @@
   ],
   "events": [
     {
-      "id": "5795a4784f5a7b1a",
-      "source": "BLS",
-      "code": "JOBS",
-      "title": "고용보고서",
-      "importance": "VIP",
-      "scheduled_at": "2026-12-04T13:30:00Z",
-      "previous": "144",
-      "actual": "-6",
-      "actual_supported": true,
-      "unit": "K",
-      "note": "2026-11 관측 · 공식 일정 스냅샷",
-      "source_url": "https://www.bls.gov/schedule/2026/home.htm",
-      "btc": {
-        "m5": 0.661,
-        "m15": 0.754,
-        "m60": -0.513
-      },
-      "status": "released"
-    },
-    {
-      "id": "fecc2db159380c98",
-      "source": "BEA",
-      "code": "TRADE",
-      "title": "미국 무역수지",
-      "importance": "SIDE",
-      "scheduled_at": "2026-12-08T13:30:00Z",
-      "previous": null,
-      "actual": null,
-      "actual_supported": false,
-      "unit": null,
-      "note": "U.S. International Trade in Goods and Services",
-      "source_url": "https://www.bea.gov/news/schedule",
-      "btc": {
-        "m5": -0.004,
-        "m15": 0.508,
-        "m60": 0.199
-      },
-      "status": "observed"
-    },
-    {
-      "id": "89caf100ab894808",
-      "source": "FED",
-      "code": "FOMC",
-      "title": "FOMC 금리결정",
-      "importance": "VIP",
-      "scheduled_at": "2026-12-09T19:00:00Z",
-      "previous": null,
-      "actual": null,
-      "actual_supported": false,
-      "unit": null,
-      "note": "경제전망(SEP)·기자회견",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "btc": {
-        "m5": -1.286,
-        "m15": -2.488,
-        "m60": -1.969
-      },
-      "status": "observed"
-    },
-    {
-      "id": "61275ef80df7e580",
-      "source": "BLS",
-      "code": "CPI",
-      "title": "소비자물가지수",
-      "importance": "VIP",
-      "scheduled_at": "2026-12-10T13:30:00Z",
-      "previous": "4.1",
-      "actual": "3.7",
-      "actual_supported": true,
-      "unit": "%",
-      "note": "2026-11 관측 · 공식 일정 스냅샷",
-      "source_url": "https://www.bls.gov/schedule/2026/home.htm",
-      "btc": {
-        "m5": -0.97,
-        "m15": -0.913,
-        "m60": -0.311
-      },
-      "status": "released"
-    },
-    {
-      "id": "f9c62e139c3d23e1",
-      "source": "BLS",
-      "code": "PPI",
-      "title": "생산자물가지수",
-      "importance": "MAIN",
-      "scheduled_at": "2026-12-15T13:30:00Z",
-      "previous": null,
-      "actual": null,
-      "actual_supported": false,
-      "unit": null,
-      "note": "2026-11 관측 · 공식 일정 스냅샷",
-      "source_url": "https://www.bls.gov/schedule/2026/home.htm",
-      "btc": {},
-      "status": "upcoming"
-    },
-    {
       "id": "d7dd598d7c71557d",
       "source": "BEA",
       "code": "GDP",
@@ -135,8 +39,12 @@
       "unit": null,
       "note": "Gross Domestic Product",
       "source_url": "https://www.bea.gov/news/schedule",
-      "btc": {},
-      "status": "upcoming"
+      "btc": {
+        "m5": -0.714,
+        "m15": -0.884,
+        "m60": -1.195
+      },
+      "status": "observed"
     },
     {
       "id": "70a0ae99f645263d",
@@ -151,8 +59,12 @@
       "unit": null,
       "note": "Personal Income and Outlays",
       "source_url": "https://www.bea.gov/news/schedule",
-      "btc": {},
-      "status": "upcoming"
+      "btc": {
+        "m5": -0.714,
+        "m15": -0.884,
+        "m60": -1.195
+      },
+      "status": "observed"
     },
     {
       "id": "2f6b672b10c1a830",
@@ -279,6 +191,22 @@
       "unit": null,
       "note": "U.S. International Trade in Goods and Services",
       "source_url": "https://www.bea.gov/news/schedule",
+      "btc": {},
+      "status": "upcoming"
+    },
+    {
+      "id": "7374483d78216b97",
+      "source": "FED",
+      "code": "FOMC",
+      "title": "FOMC 금리결정",
+      "importance": "VIP",
+      "scheduled_at": "2027-03-17T18:00:00Z",
+      "previous": null,
+      "actual": null,
+      "actual_supported": false,
+      "unit": null,
+      "note": "경제전망(SEP)·기자회견",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "btc": {},
       "status": "upcoming"
     }
