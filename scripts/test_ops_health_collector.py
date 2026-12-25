@@ -94,6 +94,16 @@ class CollectorTests(unittest.TestCase):
         self.assertIn('bithumb_account_1_unknown', issues)
         self.assertNotIn('bithumb_account_1_not_aligned', issues)
 
+    def test_disabled_bithumb_monitoring_skips_bithumb_issues(self):
+        health = healthy_snapshot()
+        health['bithumb_timer_ok'] = False
+        health['bithumb_account_1_aligned'] = None
+        health['details']['bithumb'] = {'monitoring_enabled': False, 'status_error': 'status_unavailable',
+                                        'status_age_seconds': None}
+        self.assertEqual(MODULE.assess_health(health), ('healthy', []))
+        health['main_bot_ok'] = False
+        self.assertEqual(MODULE.assess_health(health), ('critical', ['main_bot_unhealthy']))
+
     def _check_publish_signs_exact_envelope(self):
         health = {"sample_key": "server:123"}
         with tempfile.TemporaryDirectory() as directory:

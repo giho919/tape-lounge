@@ -34,7 +34,11 @@ BITHUMB_STATUS = Path(
         "/home/shyoo/mirage/user_data/state/bithumb_signal_executor.json",
     )
 )
-VERSION = "1.1"
+# Set BITHUMB_MONITORING_ENABLED=0 while the Bithumb executor is intentionally stopped.
+BITHUMB_MONITORING_ENABLED = os.getenv("BITHUMB_MONITORING_ENABLED", "1").strip().lower() not in (
+    "0", "false", "no", "off",
+)
+VERSION = "1.2"
 
 
 def iso_time(value: datetime) -> str:
@@ -268,26 +272,34 @@ def account_alignment(status: dict[str, Any] | None, index: int) -> bool | None:
     return value if isinstance(value, bool) else None
 
 
+def bithumb_issues(health: dict[str, Any]) -> list[str]:
+    issues: list[str] = []
+    details = health["details"]["bithumb"]
+    if not health["bithumb_timer_ok"]:
+        issues.append("bithumb_timer_unhealthy")
+    if health["bithumb_last_exit_code"] not in (0, None):
+        issues.append("bithumb_executor_failed")
+    for index, value in enumerate((health["bithumb_account_1_aligned"], health["bithumb_account_2_aligned"]), 1):
+        if value is None:
+            issues.append(f"bithumb_account_{index}_unknown")
+        elif value is not True:
+            issues.append(f"bithumb_account_{index}_not_aligned")
+    if details.get("status_error"):
+        issues.append("bithumb_status_error")
+    status_age = details.get("status_age_seconds")
+    if status_age is None or status_age > 900:
+        issues.append("bithumb_status_stale")
+    return issues
+
+
 def assess_health(health: dict[str, Any]) -> tuple[str, list[str]]:
     critical: list[str] = []
     degraded: list[str] = []
     details = health["details"]
     if not health["main_bot_ok"]:
         critical.append("main_bot_unhealthy")
-    if not health["bithumb_timer_ok"]:
-        critical.append("bithumb_timer_unhealthy")
-    if health["bithumb_last_exit_code"] not in (0, None):
-        critical.append("bithumb_executor_failed")
-    for index, value in enumerate((health["bithumb_account_1_aligned"], health["bithumb_account_2_aligned"]), 1):
-        if value is None:
-            critical.append(f"bithumb_account_{index}_unknown")
-        elif value is not True:
-            critical.append(f"bithumb_account_{index}_not_aligned")
-    if details["bithumb"].get("status_error"):
-        critical.append("bithumb_status_error")
-    status_age = details["bithumb"].get("status_age_seconds")
-    if status_age is None or status_age > 900:
-        critical.append("bithumb_status_stale")
+    if details["bithumb"].get("monitoring_enabled", True):
+        critical.extend(bithumb_issues(health))
     if health["root_disk_used_pct"] >= 90:
         critical.append("root_disk_critical")
     elif health["root_disk_used_pct"] >= 80:
@@ -414,6 +426,7 @@ def collect_health(now: datetime | None = None) -> dict[str, Any]:
                 "heartbeat_age_seconds": round(heartbeat_age, 1) if heartbeat_age is not None else None,
             },
             "bithumb": {
+                "monitoring_enabled": BITHUMB_MONITORING_ENABLED,
                 "timer_state": bithumb_timer.get("ActiveState"),
                 "next_run": bithumb_timer.get("NextElapseUSecRealtime") or None,
                 "service_result": bithumb_service.get("Result"),
