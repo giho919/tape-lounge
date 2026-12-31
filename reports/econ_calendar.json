@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:07:01.707454Z",
+  "generated_at": "2026-12-31T12:32:01.454706Z",
   "timezone": "Asia/Seoul",
   "consensus_available": false,
   "method": "공식 무료 일정·실제치 + Binance BTC 1분봉. 컨센서스 미사용.",
@@ -207,6 +207,38 @@
       "unit": null,
       "note": "경제전망(SEP)·기자회견",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "btc": {},
+      "status": "upcoming"
+    },
+    {
+      "id": "13bf21a28d4f5ee6",
+      "source": "BEA",
+      "code": "GDP",
+      "title": "미국 GDP",
+      "importance": "VIP",
+      "scheduled_at": "2027-03-31T12:30:00Z",
+      "previous": null,
+      "actual": null,
+      "actual_supported": false,
+      "unit": null,
+      "note": "Gross Domestic Product",
+      "source_url": "https://www.bea.gov/news/schedule",
+      "btc": {},
+      "status": "upcoming"
+    },
+    {
+      "id": "ea3e7cefd9c4a393",
+      "source": "BEA",
+      "code": "PCE",
+      "title": "PCE 물가·개인소득",
+      "importance": "VIP",
+      "scheduled_at": "2027-03-31T12:30:00Z",
+      "previous": null,
+      "actual": null,
+      "actual_supported": false,
+      "unit": null,
+      "note": "Personal Income and Outlays",
+      "source_url": "https://www.bea.gov/news/schedule",
       "btc": {},
       "status": "upcoming"
     }
