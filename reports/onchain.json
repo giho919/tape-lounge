@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "asset": "btc",
-  "generated_at": "2026-12-30T23:10:01.406361Z",
-  "as_of": "2026-12-29",
+  "generated_at": "2026-12-31T23:10:01.209151Z",
+  "as_of": "2026-12-30",
   "source": {
     "name": "Coin Metrics Community API",
     "url": "https://community-api.coinmetrics.io/v4",
@@ -10,24 +10,6 @@
     "license_note": "Community data; attribution required"
   },
   "history": [
-    {
-      "date": "2026-07-23",
-      "price": 65094.4103909994,
-      "market_cap_usd": 1305812050750.5317,
-      "mvrv": 1.2309583188260411,
-      "active_addresses": 628670,
-      "transactions": 611799,
-      "hash_rate": 834461745.249026,
-      "issuance_btc": 412.5,
-      "fees_btc": 2.79673197,
-      "blocks": 132,
-      "addresses_with_balance": 56864431,
-      "exchange_inflow_btc": 19486.67645009,
-      "exchange_outflow_btc": 21629.58944504,
-      "exchange_balance_btc": 2648456.51409198,
-      "supply_btc": 20060279.2606458,
-      "roi_1y": -45.13772586721678
-    },
     {
       "date": "2026-07-24",
       "price": 64100.1140327294,
@@ -2889,6 +2871,24 @@
       "exchange_balance_btc": 2382522.15768815,
       "supply_btc": 20131832.31257742,
       "roi_1y": -44.85274156229551
+    },
+    {
+      "date": "2026-12-30",
+      "price": 49853.6489930684,
+      "market_cap_usd": 1003669760930.9451,
+      "mvrv": 1.0113413241473221,
+      "active_addresses": 671128,
+      "transactions": 719201,
+      "hash_rate": 988598499.7478988,
+      "issuance_btc": 490.625,
+      "fees_btc": 2.64938973,
+      "blocks": 157,
+      "addresses_with_balance": 57181651,
+      "exchange_inflow_btc": 17457.93912196,
+      "exchange_outflow_btc": 20496.91983045,
+      "exchange_balance_btc": 2418674.76136391,
+      "supply_btc": 20132322.93328206,
+      "roi_1y": -43.62264049593583
     }
   ]
 }
